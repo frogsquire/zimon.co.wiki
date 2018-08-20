@@ -1,0 +1,3 @@
+The comments, issues and commit messages in this repository are largely intended to be notes to myself about progress on this project. They're made public along with the rest of the code in the hopes that they're interesting, useful, or at least serve as prima facie evidence of my skills; however, I as their author am their primary audience. 
+
+That is, this repository is not a picture-perfect, shining beacon of completed engineering. It's a one-man personal project. 
